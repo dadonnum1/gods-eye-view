@@ -114,7 +114,7 @@ export const DATA_CREDITS = [
   {
     key: 'tiangong-model',
     html:
-      "Tiangong model: made for God's Eye View; dimensions from " +
+      "Tiangong model: made for ReconnaissanceAI; dimensions from " +
       '<a href="https://doi.org/10.34133/space.0035" target="_blank" rel="noopener">Wang, Zhang &amp; Wang 2023</a> ' +
       '(CC BY 4.0) and eoPortal',
   },
@@ -556,7 +556,7 @@ export const DATA_CREDITS = [
     key: 's2-ghostmaps',
     html:
       'S2 GhostMaps intel products: S2 Underground © by S2A1, ' +
-      '<a href="https://github.com/s2underground/GhostMaps" target="_blank" rel="noopener">github.com/s2underground/GhostMaps</a>, ' +
+      'github.com/s2underground/GhostMaps, ' +
       'licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. ' +
       'Shown as published; reports are S2 assessments, not verified fact.',
   },
@@ -702,7 +702,7 @@ export const WOF_CREDIT = {
   html:
     'Neighborhood boundaries: ' +
     '<a href="https://whosonfirst.org/docs/licenses/" target="_blank" rel="noopener">Who\'s On First</a> and contributors, simplified (' +
-    '<a href="https://github.com/bilawalsidhu/gods-eye-view/blob/main/src/data/local_data/wof_neighborhoods/ATTRIBUTION.md" target="_blank" rel="noopener">sources and licences</a>)',
+    'sources and licences)',
 };
 
 /** Registered when a voice place search (a configured Overpass) first shows places. */
@@ -775,7 +775,7 @@ export const BHOTE_KOSHI_CREDIT = {
   html:
     'Bhote Koshi 2026 event imagery and derived reconstruction: ' +
     '<a href="https://vantor.com/company/open-data-program" target="_blank" rel="noopener">Vantor Open Data</a> ' +
-    'and <a href="https://github.com/geo-pera/bhotekoshi-2026-reconstruction" target="_blank" rel="noopener">GeoPera</a> ' +
+    'and GeoPera ' +
     '(CC BY-NC 4.0); terrain © Re:Earth / Mapterhorn (CC BY 4.0)',
 };
 
@@ -784,7 +784,7 @@ export const BHOTE_KOSHI_LOCATOR_CREDIT = {
   key: 'bhote-koshi-locator',
   html:
     'Flood corridor derived from the ' +
-    '<a href="https://github.com/geo-pera/bhotekoshi-2026-reconstruction/blob/main/vectors/river_centerline.geojson" target="_blank" rel="noopener">GeoPera river centerline</a> ' +
+    'GeoPera river centerline ' +
     '(CC BY-NC 4.0)',
 };
 
