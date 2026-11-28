@@ -180,7 +180,7 @@ onBeforeUnmount(() => observer?.disconnect());
         >
           <path d="M19 12H5M11 6l-6 6 6 6" />
         </svg>
-        <span>{{ t('GEV Stories') }}</span>
+        <span>{{ t('ReconnaissanceAI Stories') }}</span>
       </UiButton>
     </div>
   </header>
