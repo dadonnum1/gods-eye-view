@@ -45,7 +45,7 @@ function storyTime(params) {
 
 /**
  * Stories: Explore (the story list over the person's own globe, with
- * a pin per story) and the Story player. Every story is a GEV scene played
+ * a pin per story) and the Story player. Every story is a ReconnaissanceAI scene played
  * through SceneDirector: the scenes GEV ships and the ones the person saved
  * to Stories from the AUTHORING panel.
  * Leaving Stories puts back the globe, camera and world clock the person had.
@@ -387,7 +387,7 @@ export function createStoriesController({
       clock.play({ rate: was.rate, continuous: !was.stepping });
   }
 
-  // A GEV scene turns on its own layers and look. Put the person's back by
+  // A ReconnaissanceAI scene turns on its own layers and look. Put the person's back by
   // handing the share state saved on open to GEV's own restore, the path a
   // pasted share link takes.
   function restoreShareState(saved) {
@@ -666,7 +666,7 @@ export function createStoriesController({
     };
   };
 
-  // ── GEV scenes: the camera readout comes from the renderer's camera ──
+  // ── ReconnaissanceAI scenes: the camera readout comes from the renderer's camera ──
   let lastReadout = 0;
   function startCameraReadout() {
     stopCameraReadout();
@@ -689,7 +689,7 @@ export function createStoriesController({
     removeReadout = null;
   }
 
-  // A GEV scene's shots as installed (evidence packs add shots to a
+  // A ReconnaissanceAI scene's shots as installed (evidence packs add shots to a
   // recipe), so chapters and length match what plays.
   const untitled = (title, i) =>
     !title ||
@@ -1082,7 +1082,7 @@ export function createStoriesController({
         chapterIndex: 0,
       };
       const start = () => {
-        // A GEV scene plays on the person's own globe and layers.
+        // A ReconnaissanceAI scene plays on the person's own globe and layers.
         if (saved) saved.ranScene = saved.playedScene = true;
         document.body.classList.add('stories-scene');
         player = createGevPlayer(director, story, { onTick });
@@ -1174,7 +1174,7 @@ export function createStoriesController({
     /** Layout changed (panel width, sheet, feed size): place the pins again. */
     reframe: refreshPinLayout,
     /**
-     * A GEV scene leaves Stories for GEV's own Scenes panel: the globe stays
+     * A ReconnaissanceAI scene leaves Stories for GEV's own Scenes panel: the globe stays
      * where the story was, and the scene and its current shot are selected
      * there for authoring.
      */
