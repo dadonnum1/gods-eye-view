@@ -90,7 +90,7 @@ import { preloadOwnerFlags } from './ownerFlag.js';
 import { flushAllPanelContent } from './rail/panelContent.js';
 
 /**
- * Central UI orchestrator for the God's Eye View application.
+ * Central UI orchestrator for the ReconnaissanceAI application.
  *
  * Responsibilities:
  * - Visual controls and presets backed by the VisualEffects controller.
