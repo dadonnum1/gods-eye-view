@@ -31,7 +31,7 @@ const StoryScreen = defineAsyncComponent(
 );
 
 /**
- * GEV Stories, as the Stories prototype lays it out: a Stories button in
+ * ReconnaissanceAI Stories, as the Stories prototype lays it out: a Stories button in
  * GEV's top-right row, Explore (the globe beside the story feed) and the
  * Story page. Both show GEV's own Cesium globe through their map areas.
  */
@@ -87,7 +87,7 @@ function watchCorner() {
 }
 
 // ── GEV's required credit line: bottom left of the map, at every size ──
-// A playing GEV scene turns on GEV's recording mode, whose rule drops the
+// A playing ReconnaissanceAI scene turns on GEV's recording mode, whose rule drops the
 // credit to the window's bottom edge, under the Stories timeline. Measure
 // the map instead and pin the credit just inside it, playing or not.
 let creditSlot = null;
@@ -352,7 +352,7 @@ watch([mode, storyId], () => nextTick(watchCredit));
         :style="{ top: `${entry.top + 52}px`, right: `${Math.max(12, entry.right - 40)}px` }"
       >
         <span class="k">{{ t('NEW') }}</span>
-        <h2 id="hPopT">{{ t('GEV Stories') }}</h2>
+        <h2 id="hPopT">{{ t('ReconnaissanceAI Stories') }}</h2>
         <p>{{ t('Curated, interactive views of what is happening on Earth. Play one, take over the map whenever you like, then pick the story back up.') }}</p>
         <div class="row">
           <UiButton class="tbtn solid" @click="openExplore">{{ t('Browse stories') }}</UiButton>
